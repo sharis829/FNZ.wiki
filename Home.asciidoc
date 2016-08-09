@@ -3,3 +3,63 @@ Welcome to the FNZ wiki!
 
 
 https://fnz-group.webex.com/mw3100/mywebex/default.do?service=1&siteurl=fnz-group&nomenu=true&main_url=%2Fmc3100%2Fe.do%3Fsiteurl%3Dfnz-group%26AT%3DMI%26EventID%3D440978837%26UID%3D0%26Host%3DQUhTSwAAAALMFy5C1aYP4MF6YVEwhNGU27MdDPPmMGVNSnAtD7NjocpC_65DlSwe9nS8bl7lwbB2KCQnLF7SkrnIlYkrM-e80%26FrameSet%3D2%26MTID%3Dm55b378058698c0041e65aa3f7cb03c20
+
+
+
+
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8" />
+		<title></title>
+		<link href='css/bootstrap.css' rel='stylesheet'>
+		<link href='css/style.css' rel='stylesheet'>
+	</head>
+	<body>
+		<section class='page-buy'>
+			<div class='container-fluid'>
+				<h1>Buy</h1>
+				<p>Lorem ipsum sit amet, consectetur adipiscing elit. Etiam tincidunt, risus at iaculis semper, massa nibh varius sem, vulputate varius nunc nulla eget risus.</p>
+				<p>Lorem ipsum sit amet, consectetur adipiscing elit. Etiam tincidunt, risus at iaculis semper, massa nibh varius sem, vulputate varius nunc nulla eget risus.</p>
+				<button class='btn btn-primary btn-buy'>Buy</button>
+			</div>
+		</section>
+		
+		<section class='page-investment-selection'>
+			<button class='close'><span>&times;</span></button> 
+			<div class='container-fluid'>
+				<h1>Investment selction</h1>
+				<button class='btn btn-primary btn-filter'>Filter</button>
+				<p>Lorem ipsum sit amet, consectetur adipiscing elit. Etiam tincidunt, risus at iaculis semper, massa nibh varius sem, vulputate varius nunc nulla eget risus.</p>
+				<p>Lorem ipsum sit amet, consectetur adipiscing elit. Etiam tincidunt, risus at iaculis semper, massa nibh varius sem, vulputate varius nunc nulla eget risus.</p>
+			</div>
+		</section>
+		
+		<section class='page-filter'>
+			
+		</section>
+	</body>
+	<script src="js/behavior.js"></script>
+	<script src="js/behavior.js"></script>
+</html>
+
+body{
+	padding: 20px;
+}
+p{
+	margin: 40px 0;
+}
+
+h1, button{
+	text-transform: uppercase;
+}
+
+.page-investment-selection{
+	display: none;
+}
+
+.page-filter{
+	display: none;
+}
+
+
